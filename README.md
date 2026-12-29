@@ -7,3 +7,5 @@ Builds a packing checklist from the destination, number of days, expected weathe
 Run `/travel-packer` followed by your destination, number of days, expected weather and planned activities — or just say "Make me a packing list" or "What should I pack for my trip".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
